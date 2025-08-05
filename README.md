@@ -1,0 +1,2 @@
+# rust
+hello rust
